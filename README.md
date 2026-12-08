@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Chatwork is a Japanese business messaging and collaboration platform similar to Slack, providing group chat rooms, task management, file sharing, and video calls for teams and organizations. The Chatwork REST API v2 enables programmatic access to user info, contacts, chat rooms, messages, tasks, and files, authenticated via an API token sent in the X-ChatWorkToken HTTP header.
+Chatwork is a Japanese business messaging and collaboration platform that offers group chat rooms, task management, file sharing, and video calls for teams and organizations. It aims to improve productivity by providing real‑time communication, secure messaging, and integrated project tools. The Chatwork REST API v2 allows programmatic access to user information, contacts, rooms, messages, tasks, and files, using an API token supplied in the X‑ChatWorkToken header. The service is positioned as a secure, enterprise‑grade alternative to other messaging solutions, supporting multilingual teams and offering a web‑based interface as well as mobile apps.
 
 **Areas:** Messaging · Chat · Collaboration · Productivity · Task
 
@@ -100,6 +100,29 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Chatwork Agentic Access](https://apis.io/agentic-access/chatwork/chatwork-agentic-access/)
 
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [Contact](https://apis.io/schemas/chatwork/chatwork-contact/)
+- [File](https://apis.io/schemas/chatwork/chatwork-file/)
+- [IncomingRequest](https://apis.io/schemas/chatwork/chatwork-incoming-request/)
+- [InviteLink](https://apis.io/schemas/chatwork/chatwork-invite-link/)
+- [Me](https://apis.io/schemas/chatwork/chatwork-me/)
+- [Member](https://apis.io/schemas/chatwork/chatwork-member/)
+- [Message](https://apis.io/schemas/chatwork/chatwork-message/)
+- [MyStatus](https://apis.io/schemas/chatwork/chatwork-my-status/)
+- [Room](https://apis.io/schemas/chatwork/chatwork-room/)
+- [RoomCreate](https://apis.io/schemas/chatwork/chatwork-room-create/)
+- [RoomUpdate](https://apis.io/schemas/chatwork/chatwork-room-update/)
+- [Task](https://apis.io/schemas/chatwork/chatwork-task/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Chatwork Context](https://apis.io/jsonld/chatwork/chatwork-context/)
+
 #### Collections (10)
 
 Postman and Open Collection request collections.
@@ -115,6 +138,12 @@ Postman and Open Collection request collections.
 - [Chatwork API v2 Contacts Rooms API](https://apis.io/collections/chatwork/open-chatwork-rooms-api/)
 - [Chatwork API v2 Contacts Tasks API](https://apis.io/collections/chatwork/open-chatwork-tasks-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Chatwork API Rules](https://apis.io/rules/chatwork/chatwork-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -123,32 +152,42 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Chatwork Domain Security](https://apis.io/security/chatwork/chatwork-domain-security/)
 - [Chatwork Vulnerability Disclosure](https://apis.io/security/chatwork/chatwork-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Chatwork Plans Pricing](https://apis.io/plans/chatwork/chatwork-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://go.chatwork.com)
 - [Documentation](https://developer.chatwork.com)
+- [Getting started](https://developer.chatwork.com/docs/getting-started)
 - [API reference](https://developer.chatwork.com/reference)
-- [Pricing](https://go.chatwork.com/en/price/)
+- [Pricing](https://go.chatwork.com/en/pricing/)
 - [Support](https://help.chatwork.com)
+- [Security](https://go.chatwork.com/en/security/)
+- [Terms of service](https://go.chatwork.com/en/terms.html)
+- [Privacy policy](https://go.chatwork.com/en/privacy.html)
 - [GitHub](https://github.com/chatwork)
 - [Status](https://status.chatwork.com)
 
 ## API Evangelist rating
 
-**Kin Score 25.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 48.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 25.0 |
+| Contract quality | 55.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 33.3 |
 | Access clarity | 0.0 |
 
-**Agent readiness 20.4** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -171,6 +210,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
