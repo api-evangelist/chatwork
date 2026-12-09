@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Chatwork is a Japanese business messaging and collaboration platform that offers group chat rooms, task management, file sharing, and video calls for teams and organizations. It aims to improve productivity by providing real‑time communication, secure messaging, and integrated project tools. The Chatwork REST API v2 allows programmatic access to user information, contacts, rooms, messages, tasks, and files, using an API token supplied in the X‑ChatWorkToken header. The service is positioned as a secure, enterprise‑grade alternative to other messaging solutions, supporting multilingual teams and offering a web‑based interface as well as mobile apps.
+Chatwork is a Japanese business messaging and collaboration platform similar to Slack, providing group chat rooms, task management, file sharing, and video calls for teams and organizations. The Chatwork REST API v2 enables programmatic access to user info, contacts, chat rooms, messages, tasks, and files, authenticated via an API token sent in the X-ChatWorkToken HTTP header.
 
 **Areas:** Messaging · Chat · Collaboration · Productivity · Task
 
@@ -87,6 +87,12 @@ Everything profiled for Chatwork is published on APIs.io rather than in this rep
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Chatwork Webhooks](https://apis.io/asyncapis/chatwork/chatwork-webhooks/)
 
 #### MCP servers (1)
 
